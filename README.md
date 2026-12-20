@@ -1,47 +1,90 @@
-<h1 align="left">Hi 👋! My name is AbdalrhmanZakria</h1>
 
-###
+<h1 align="center">Hi, I'm Abdalrhman Mohamed Zakaria </h1>
 
-<h2 align="left">ASP.NET Core Engineer</h2>
+<h3 align="center">Junior .NET Backend Developer</h3>
 
-###
+<p align="center">
+  <a href="https://abdalrhmanzakria24.github.io/abdalrhman-portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge"/>
+  </a>
+  <a href="https://www.linkedin.com/in/abdalrhman-zakria-b1baa6364/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="mailto:bodyzakria09@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="30" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="30" alt="dotnetcore logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="30" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="30" alt="linkedin logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
-</div>
+## 👨‍💻 About Me
 
-###
+I'm a Computer Science and Artificial Intelligence student at Fayoum University and a Junior .NET Backend Developer based in Cairo, Egypt.
 
-<div align="left">
-  <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitch logo"  />
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-</div>
+I enjoy building scalable, secure, and maintainable backend systems using ASP.NET Core, Clean Architecture, Microservices, and modern software engineering practices.
 
-###
+- Experienced in developing RESTful APIs and distributed systems.
+- Interested in software architecture, cloud-native development, and DevOps.
+- Currently improving my knowledge of distributed systems and system design.
+- Open to Junior .NET Backend Developer opportunities.
 
+## 🛠️ Technical Skills
 
-###
+### Backend Development
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet" />
+
+- ASP.NET Core Web API & MVC
+- Entity Framework Core, LINQ
+- MediatR, FluentValidation, Mapster
+- JWT, ASP.NET Core Identity
+- SignalR
+
+### Architecture & Design Patterns
+
+- Clean Architecture
+- Microservices Architecture
+- CQRS and Event-Driven Architecture
+- SOLID Principles
+- Repository Pattern & Unit of Work
+- Dependency Injection
+- Domain-Driven Design Fundamentals
+
+### Databases & Distributed Systems
+
+<img src="https://skillicons.dev/icons?i=redis,rabbitmq" />
+
+- Microsoft SQL Server
+- Redis & Distributed Caching
+- RabbitMQ & Integration Events
+- Multi-Tenancy
+- YARP API Gateway
+
+### DevOps & Tools
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,linux,postman,visualstudio,vscode" />
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,bootstrap" />
+
+## 🚀 Featured Projects
+
+| Project | Description |
+| --- | --- |
+| [HR Management & ERP](https://github.com/AbdalrhmanZakria24/ERP_Hr) | Distributed HR platform using .NET 10, Microservices, RabbitMQ, Redis, YARP and Docker. |
+| [Cashier POS](https://github.com/AbdalrhmanZakria24/Cashier) | Multi-tenant SaaS POS and business management platform. |
+| [Air Route Management](https://github.com/AbdalrhmanZakria24/AirRouteManagementSystem) | Airline booking system with real-time support and AI-powered customer interaction. |
+| [Cinema Ticket Booking](https://github.com/AbdalrhmanZakria24/UpdatesInCinemaTeciects) | Cinema ticket reservation and movie management system. |
+| [Online Fast Food Ordering](https://github.com/AbdalrhmanZakria24/OnlineFastFoodMVC) | Responsive food ordering application using ASP.NET Core MVC. |
+
+## 🎓 Education & Training
+
+- Bachelor's Degree in Computer Science and Artificial Intelligence — Fayoum University
+- .NET Backend Diploma — Eraa Soft
+- .NET Backend Development — ITI
+- Angular Frontend Development — ITI
+
+## 📫 Let's Connect
+
+- [Personal Portfolio](https://abdalrhmanzakria24.github.io/abdalrhman-portfolio/)
+- [LinkedIn](https://www.linkedin.com/in/abdalrhman-zakria-b1baa6364/)
+- Email: bodyzakria09@gmail.com
